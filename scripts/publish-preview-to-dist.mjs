@@ -192,6 +192,20 @@ function addShowcase(html, route) {
   return html;
 }
 
+function normalizeInternalPageLinks(html) {
+  // Preview exports use explicit index.html links. Link to the public
+  // canonical paths while preserving query strings and fragment identifiers.
+  return html.replace(/href="(\/(?!\/)[^"]*?)\/index\.html(?=[?#"])/g, 'href="$1')
+    .replace(/href="\/index\.html(?=[?#"])/g, 'href="/')
+}
+
+function addContextLinks(html, route) {
+  if (route !== '/leistungen') return html
+  const links = `<section class="section section--paper" aria-labelledby="regional-themen"><div class="wrap"><h2 id="regional-themen">Leistungen im regionalen Zusammenhang</h2><ul><li><a href="/digitale-unternehmensberatung-calw">Digitale Unternehmensberatung in Calw</a></li><li><a href="/digitalisierung-calw">Digitalisierung für Unternehmen in Calw</a></li><li><a href="/website-handwerker-calw">Websites für Handwerksbetriebe in Calw</a></li></ul></div></section>`
+  if (!html.includes('</main>')) throw new Error('Hauptinhalt für regionale Verweise fehlt.')
+  return html.replace('</main>', `${links}</main>`)
+}
+
 function copyPages(directory, target, route = '') {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
     if (entry.isDirectory()) {
@@ -208,6 +222,8 @@ function copyPages(directory, target, route = '') {
       html = installLeadForm(html, route);
       html = improvePageMessaging(html, route);
       html = addShowcase(html, route);
+      html = addContextLinks(html, route);
+      html = normalizeInternalPageLinks(html);
       html = addFontAssets(html);
       writeFileSync(join(target, entry.name), html);
     }
@@ -222,3 +238,4 @@ const optimizedSiteCss = siteCss.replace(/^@import url\('https:\/\/fonts\.google
 if (optimizedSiteCss === siteCss) throw new Error('Der Google-Fonts-CSS-Import konnte nicht aus dem Build entfernt werden.');
 writeFileSync(siteCssPath, optimizedSiteCss);
 console.log('STRUKTIVA Vorschau-Seiten in den Vercel-Build übernommen.');
+
