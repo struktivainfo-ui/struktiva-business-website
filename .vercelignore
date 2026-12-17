@@ -13,7 +13,9 @@
 docs
 output
 test-results
-tests
+tests/*
+!tests/leads.test.mjs
+!tests/struktiva-51.test.mjs
 tools
 public/marketing
 wix-astro
