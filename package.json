@@ -4,13 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "vite build && node scripts/prerender-campaign-routes.mjs && node scripts/publish-preview-to-dist.mjs",
+    "dev": "vite struktiva-v5 --host 0.0.0.0",
+    "build": "npm run test:release && node scripts/build-struktiva-51.mjs",
     "preview": "vite preview --host 0.0.0.0",
     "test:website-check": "node --test tests/website-check-phase-a.test.mjs tests/website-check-phase-b.test.mjs tests/website-check-phase-c.test.mjs tests/website-check-phase-d.test.mjs tests/digital-check-website.test.mjs",
     "test:seo": "node --test tests/local-seo-pages.test.mjs",
     "test:seo:dist": "node scripts/audit-local-seo-build.mjs",
-    "test:leads": "node --test tests/leads.test.mjs"
+    "test:leads": "node --test tests/leads.test.mjs",
+    "test:release": "env -u LEAD_WEBHOOK_URL node --test tests/leads.test.mjs tests/struktiva-51.test.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",

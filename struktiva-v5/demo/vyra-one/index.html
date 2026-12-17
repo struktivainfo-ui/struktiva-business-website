@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eef5fc">
+  <meta name="description" content="VYRA One ist eine fiktive Robotikstudie von STRUKTIVA. Entdecke die Sensorik, Greiftechnik und mögliche Einsätze des humanoiden Roboters.">
+  <title>VYRA One – Humanoide Robotik | STRUKTIVA</title>
+  <link rel="icon" href="/demo/vyra-one/assets/vyra.svg" type="image/svg+xml">
+  <link rel="preload" href="/demo/vyra-one/assets/hero.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="/demo/vyra-one/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/demo/vyra-one/assets/fonts/inter-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/demo/vyra-one/site.css">
+  <script defer src="/demo/vyra-one/app.js"></script>
+  <script defer src="/demo/vyra-one/simulation.js"></script>
+<meta name="robots" content="noindex,follow"><meta name="generator" content="STRUKTIVA 5.1"><meta property="og:image" content="https://struktiva.de/assets/hero.webp"><meta name="twitter:card" content="summary_large_image"></head>
+<body>
+  <a class="skip" href="#start" data-en="Skip to content">Zum Inhalt</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="brand" viewBox="0 0 179 40">
+        <path fill="#144dff" d="M0 3h11.3L25 26.4 38.6 3H50L30.1 37H19.7zm17.5 0h15.1L25 16z"/>
+        <g fill="currentColor">
+          <path d="M59 10h6.4l8.4 14.4L82 10h6.3L76.6 30h-5.8zM89 10h6.9l7.2 7.8 7.1-7.8h6.8l-11.2 12.2V30h-5.6v-7.8zM120 10h16.4c5.3 0 8.3 2.8 8.3 7 0 3.3-1.9 5.5-5.2 6.4L146 30h-7.3l-9-10.2h6.4c2.1 0 3.1-.9 3.1-2.6 0-1.8-1-2.6-3.1-2.6h-10.7V30H120z"/>
+          <path fill-rule="evenodd" d="M145 30l11.5-20h5.7L174 30h-6.2l-1.9-3.6h-13.1l-2 3.6zm10.3-7.9h8.2l-4.1-7.3z" transform="translate(4 0)"/>
+        </g>
+      </symbol>
+      <symbol id="i-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c5.3 5.4 5.3 13.6 0 19-5.3-5.4-5.3-13.6 0-19Z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2.5 8h19m-19 8h19"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5 9.5-10"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.1 4.8a1 1 0 0 1 1.55-.86l11.1 7.22a1 1 0 0 1 0 1.68l-11.1 7.22A1 1 0 0 1 7.1 19.2Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.25 5.5v13m7.5-13v13" stroke-width="4" stroke-linecap="round"/></symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 1 5"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8.5 3.5h-5v5m12-5h5v5m-17 7v5h5m7 0h5v-5"/></symbol>
+      <symbol id="i-doc" viewBox="0 0 24 24"><path d="M13.5 2.5H6A1.5 1.5 0 0 0 4.5 4v16A1.5 1.5 0 0 0 6 21.5h12a1.5 1.5 0 0 0 1.5-1.5V8.5zM13.5 3v6H19M8.5 13h7m-7 4h5"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+      <symbol id="i-vision" viewBox="0 0 24 24"><path d="M3 9V5a2 2 0 0 1 2-2h4m6 0h4a2 2 0 0 1 2 2v4M3 15v4a2 2 0 0 0 2 2h4m6 0h4a2 2 0 0 0 2-2v-4"/><circle cx="12" cy="12" r="4.25"/></symbol>
+      <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h4l3-9 5 18 3-9h5"/></symbol>
+    </defs>
+  </svg>
+  <header id="topbar">
+    <div class="wrap bar">
+      <a class="logo" href="#start" aria-label="VYRA One"><svg aria-hidden="true"><use href="#brand"/></svg></a>
+      <nav id="nav" aria-label="Hauptnavigation" data-en-label="Main navigation">
+        <a href="#start" aria-current="location" data-en="Overview">Übersicht</a>
+        <a href="#technologie" data-en="Technology">Technologie</a>
+        <a href="#einsatz" data-en="Applications">Einsatzbereiche</a>
+        <a href="#daten" data-en="Specifications">Technische Daten</a>
+      </nav>
+      <div class="controls">
+        <div class="language">
+          <button type="button" class="language-trigger" aria-controls="languages" aria-expanded="false" aria-label="Sprache wählen" data-en-label="Choose language">
+            <svg class="icon"><use href="#i-world"/></svg><span>DE</span><svg class="icon chevron"><use href="#i-chevron"/></svg>
+          </button>
+          <div class="language-list" id="languages" hidden>
+            <button type="button" data-lang="de" lang="de" aria-pressed="true">Deutsch<svg class="icon"><use href="#i-check"/></svg></button>
+            <button type="button" data-lang="en" lang="en" aria-pressed="false">English<svg class="icon"><use href="#i-check"/></svg></button>
+          </div>
+        </div>
+        <button type="button" class="pill dark contact" data-dialog="contact" data-en="Contact">Kontakt</button>
+        <button type="button" class="burger" aria-controls="nav" aria-expanded="false" aria-label="Menü" data-en-label="Menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="start" aria-labelledby="main-title" data-view="0">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <div class="overline"><span class="stripes" aria-hidden="true"></span>VYRA ONE<span class="separator"></span><span class="eyebrow-sub" data-en="Concept study">Konzeptstudie</span></div>
+          <h1 id="main-title"><span data-en="A robot">Robotik, die</span><br><span class="blue" data-en="that thinks.">mitdenkt.</span></h1>
+          <p class="lead" data-en="VYRA One is a humanoid robot that identifies, picks up and hands parts to your team.">Der humanoide Roboter VYRA One erkennt Bauteile, greift sie präzise und reicht sie deinem Team an.</p>
+          <div class="actions">
+            <a class="pill primary" href="#technologie" data-en="Explore technology">Technologie entdecken</a>
+            <button class="play-tour" type="button" data-dialog="tour"><span class="round-play"><svg class="icon"><use href="#i-play"/></svg></span><span data-en="Start tour">Tour starten</span></button>
+          </div>
+        </div>
+        <div class="visual" id="visual">
+          <div class="art">
+            <div class="product active" data-photo="0">
+              <img src="/demo/vyra-one/assets/hero.webp" width="1254" height="1254" fetchpriority="high" alt="VYRA One mit schwarzem Visier, blauem Lichtband und freiliegender Halsmechanik" data-en-alt="VYRA One with a black visor, a blue light strip and exposed neck mechanisms">
+            </div>
+            <div class="product" data-photo="1" inert>
+              <img src="/demo/vyra-one/assets/hand.webp" width="1254" height="1254" alt="Die Roboterhand hält einen blauen Würfel" data-en-alt="The robotic hand holds a blue cube">
+            </div>
+            <div class="product" data-photo="2" inert>
+              <img src="/demo/vyra-one/assets/body.webp" width="1254" height="1254" alt="VYRA One in voller Größe bei einem Schritt nach vorn" data-en-alt="A full-length view of VYRA One taking a step">
+            </div>
+            <svg class="guide" viewBox="0 0 1000 1000" aria-hidden="true" fill="none" stroke="currentColor">
+              <g class="guide-head">
+                <path d="M 69,462 A 414 414 0 0 1 268,40 M 686,27 A 414,414 0 0 1 842,592 M 819,625 A 414,414 0 0 1 677,758"/>
+                <path stroke-dasharray="1 9" stroke-width="4" d="M 99,260 A 402,402 0 0 1 210,104 M 729,74 A 402,402 0 0 1 833,579"/>
+                <path opacity=".36" d="M 598,30 A 385,385 0 0 1 815,552 M 111,289 A 385,385 0 0 1 307,54"/>
+                <path d="M 105 102h16m-8-8v16m715 58h16m-8-8v16M755 587h16m-8-8v16M148 673h16m-8-8v16"/>
+              </g>
+            </svg>
+            <div class="hotspots"></div>
+          </div>
+          <button class="expand circle" aria-label="Ansicht vergrößern" data-en-label="Enlarge view" data-dialog="zoom"><svg class="icon"><use href="#i-expand"/></svg></button>
+        </div>
+        <div class="gallery" role="group" aria-label="Produktansichten" data-en-label="Product views">
+          <button class="thumb" type="button" data-id="0" aria-label="Kopf anzeigen" data-en-label="Show head" aria-pressed="true"><img src="/demo/vyra-one/assets/hero.webp" alt=""></button>
+          <button class="thumb" type="button" data-id="1" aria-label="Greifhand anzeigen" data-en-label="Show hand" aria-pressed="false"><img src="/demo/vyra-one/assets/hand.webp" alt=""></button>
+          <button class="thumb" type="button" data-id="2" aria-label="Ganzkörperansicht anzeigen" data-en-label="Show full body" aria-pressed="false"><img src="/demo/vyra-one/assets/body.webp" alt=""></button>
+          <div class="index" aria-hidden="true"><strong>01</strong><span class="meter"><i></i></span>03</div>
+        </div>
+      </div>
+    </section>
+    <section id="technologie" class="section tech" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="overline"><span class="stripes" aria-hidden="true"></span><span data-en="Technology">Technologie</span></div>
+        <h2 id="tech-title" data-en="How VYRA picks up a cube.">Wie VYRA einen Würfel greift.</h2>
+        <div class="tech-grid">
+          <div class="screen" data-step="0">
+            <div class="screen-label"><svg class="icon"><use href="#i-cube"/></svg><span data-en="Grip simulation">Greifsimulation</span></div>
+            <canvas id="simulation" role="img" aria-label="3D-Simulation einer Roboterhand, die einen Würfel erfasst und anhebt" data-en-label="3D simulation of a robotic grasp that detects and lifts a cube"></canvas>
+            <div class="screen-controls">
+              <button type="button" class="run" aria-label="Simulation starten" data-en-label="Play simulation"><svg class="icon"><use href="#i-play"/></svg></button>
+              <div class="timeline" aria-hidden="true"><i></i></div>
+              <span class="time">0:00 / 0:12</span>
+            </div>
+          </div>
+          <div class="stages">
+            <div class="stage">
+              <h3><button type="button" class="step" aria-expanded="true" aria-controls="step-a"><svg class="icon"><use href="#i-vision"/></svg><span data-en="Sense the object">Objekt erkennen</span><svg class="icon plus"><use href="#i-plus"/></svg></button></h3>
+              <div class="explain" id="step-a"><p data-en="Depth cameras in the visor read the edges of the cube. From those points, VYRA determines its position, size and orientation on the work surface.">Tiefenkameras im Visier erfassen die Kanten des Würfels. Aus diesen Punkten bestimmt VYRA, wie groß der Würfel ist und wie er auf der Arbeitsfläche liegt.</p></div>
+            </div>
+            <div class="stage">
+              <h3><button type="button" class="step" aria-expanded="false" aria-controls="step-b"><svg class="icon"><use href="#i-cube"/></svg><span data-en="Plan the grasp">Griff planen</span><svg class="icon plus"><use href="#i-plus"/></svg></button></h3>
+              <div class="explain" id="step-b" hidden><p data-en="VYRA selects two opposing faces and positions its fingers. The simulation marks where the fingertips should touch the cube.">VYRA wählt zwei gegenüberliegende Flächen und richtet die Finger darauf aus. Die Simulation markiert, wo die Fingerspitzen den Würfel berühren sollen.</p></div>
+            </div>
+            <div class="stage">
+              <h3><button type="button" class="step" aria-expanded="false" aria-controls="step-c"><svg class="icon"><use href="#i-wave"/></svg><span data-en="Adjust the pressure">Kraft dosieren</span><svg class="icon plus"><use href="#i-plus"/></svg></button></h3>
+              <div class="explain" id="step-c" hidden><p data-en="Sensors in the fingertips register contact. VYRA closes its fingers until the cube is held securely, then lifts it off the surface.">Sensoren in den Fingerspitzen melden den Kontakt. VYRA schließt die Finger, bis der Würfel sicher zwischen ihnen liegt. Erst dann hebt die Hand ihn an.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section uses" id="einsatz" aria-labelledby="use-title">
+      <div class="wrap">
+        <div class="overline"><span class="stripes" aria-hidden="true"></span><span data-en="Applications">Einsatzbereiche</span></div>
+        <div class="use-title">
+          <h2 id="use-title" data-en="VYRA at work.">VYRA im Einsatz.</h2>
+          <div class="segmented" role="group" aria-label="Einsatzbereich wählen" data-en-label="Choose an application">
+            <button type="button" aria-pressed="true" data-en="Assembly">Montage</button>
+            <button type="button" aria-pressed="false" data-en="Logistics">Logistik</button>
+            <button type="button" aria-pressed="false" data-en="Inspection">Qualitätsprüfung</button>
+          </div>
+        </div>
+        <div class="use-content" data-case="0" aria-live="polite">
+          <div class="case-photo"><img loading="lazy" src="/demo/vyra-one/assets/cases.webp" width="1024" height="1536" alt="VYRA One reicht einem Mitarbeiter ein Bauteil."></div>
+          <div class="case-text">
+            <article>
+              <h3 data-en="The right part within reach.">Das richtige Teil zur Hand.</h3>
+              <p data-en="At an assembly station, VYRA picks out the next part and presents it in the orientation needed for installation. The technician can keep holding the workpiece.">Am Montageplatz sucht VYRA das nächste Bauteil heraus und reicht es passend ausgerichtet an. So kann der Mitarbeiter das Werkstück mit beiden Händen in Position halten.</p>
+            </article>
+            <article hidden>
+              <h3 data-en="From shelf to station.">Vom Regal zum Arbeitsplatz.</h3>
+              <p data-en="VYRA carries a tote of small parts from the warehouse to the assembly line. On the way back, it picks up empty containers for the next run.">VYRA bringt eine Kiste mit Kleinteilen aus dem Lager zur Montagelinie. Auf dem Rückweg nimmt der Roboter leere Behälter für die nächste Lieferung mit.</p>
+            </article>
+            <article hidden>
+              <h3 data-en="A second look at the surface.">Ein zweiter Blick aufs Detail.</h3>
+              <p data-en="VYRA rotates a bearing under a light and compares its surface with reference images. It sets aside parts with potential defects for a specialist to review.">VYRA dreht ein Lager unter einer Lichtquelle und vergleicht seine Oberfläche mit Referenzbildern. Auffällige Teile legt der Roboter zur Prüfung durch eine Fachkraft beiseite.</p>
+            </article>
+            <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="daten" class="section specs" aria-labelledby="specs-title">
+      <div class="wrap spec-grid">
+        <div class="silhouette"><img src="/demo/vyra-one/assets/body.webp" width="1254" height="1254" loading="lazy" alt=""><div class="ruler" aria-hidden="true"><span>175 cm</span></div></div>
+        <div class="spec-info">
+          <div class="overline"><span class="stripes" aria-hidden="true"></span>VYRA ONE</div>
+          <h2 id="specs-title" data-en="Specifications.">Technische Daten.</h2>
+          <dl>
+            <div><dt data-en="Height">Körpergröße</dt><dd data-en="1.75 m">1,75 m</dd></div>
+            <div><dt data-en="Weight">Eigengewicht</dt><dd>62 kg</dd></div>
+            <div><dt data-en="Two-handed payload">Traglast mit beiden Händen</dt><dd data-en="Up to 15 kg">Bis zu 15 kg</dd></div>
+            <div><dt data-en="Degrees of freedom">Freiheitsgrade</dt><dd>42</dd></div>
+            <div><dt data-en="Walking speed">Gehgeschwindigkeit</dt><dd data-en="Up to 5 km/h">Bis zu 5 km/h</dd></div>
+            <div><dt data-en="Battery life">Akkulaufzeit</dt><dd data-en="Up to 6 h">Bis zu 6 h</dd></div>
+          </dl>
+          <p class="note" data-en="These figures are design targets for a fictional robot.">Die Werte sind Entwurfsziele für einen fiktiven Roboter.</p>
+          <a class="pill dark" id="data-sheet" href="/demo/vyra-one/assets/VYRA-One-DE.pdf" download><svg class="icon"><use href="#i-doc"/></svg><span data-en="Data sheet (PDF)">Datenblatt (PDF)</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <div class="overline"><span class="stripes" aria-hidden="true"></span>STRUKTIVA</div>
+          <h2 data-en="Your product in focus.">Dein Produkt im Fokus.</h2>
+          <p data-en="We build interactive websites that make complex products easy to understand.">Wir entwickeln interaktive Websites, die komplexe Produkte verständlich machen.</p>
+        </div>
+        <button class="pill" data-dialog="contact" data-en="Discuss a project">Projekt besprechen</button>
+      </div>
+      <div class="legal">
+        <a class="logo" href="#start" aria-label="VYRA One"><svg aria-hidden="true"><use href="#brand"/></svg></a>
+        <p data-en="VYRA One is a fictional product study by STRUKTIVA.">VYRA One ist eine fiktive Produktstudie von STRUKTIVA.</p>
+        <a href="https://struktiva.de" target="_blank" rel="noopener noreferrer">struktiva.de</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="detail" class="small-dialog" aria-labelledby="detail-title">
+    <button class="circle close" type="button" aria-label="Schließen" data-en-label="Close" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="detail-photo"><img src="/demo/vyra-one/assets/hero.webp" alt=""></div>
+    <div class="dialog-copy">
+      <div class="overline"><span class="stripes" aria-hidden="true"></span>VYRA ONE</div>
+      <h2 id="detail-title"></h2>
+      <p></p>
+      <button class="pill primary done" type="button" data-en="Back to the model">Zurück zum Modell</button>
+    </div>
+  </dialog>
+  <dialog id="contact" class="small-dialog" aria-labelledby="contact-title">
+    <button class="circle close" type="button" aria-label="Schließen" data-en-label="Close" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="dialog-copy">
+      <div class="overline"><span class="stripes" aria-hidden="true"></span>STRUKTIVA</div>
+      <h2 id="contact-title" data-en="Let’s talk about your website.">Lass uns über deine Website sprechen.</h2>
+      <p data-en="VYRA One is a fictional concept by STRUKTIVA. Tell us about your product and what you want your visitors to experience.">VYRA One ist eine fiktive Konzeptstudie von STRUKTIVA. Schreib uns, welches Produkt du zeigen möchtest und was deine Besucher ausprobieren sollen.</p>
+      <div class="email"><span>struktiva.info@gmail.com</span><button type="button" aria-label="E-Mail-Adresse kopieren" data-en-label="Copy email address" class="circle copy"><svg class="icon"><use href="#i-copy"/></svg></button></div>
+      <div class="feedback" aria-live="polite"></div>
+      <a class="pill primary" id="email-link" href="mailto:struktiva.info@gmail.com?subject=Website-Anfrage%20zu%20VYRA%20One"><svg class="icon"><use href="#i-mail"/></svg><span data-en="Write email">E-Mail schreiben</span></a>
+    </div>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <button class="circle close" type="button" aria-label="Schließen" data-en-label="Close" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="viewer-main">
+      <div class="showcase">
+        <div class="viewer-img"><img draggable="false" src="/demo/vyra-one/assets/hero.webp" alt=""></div>
+        <div class="zoom-buttons">
+          <button type="button" class="circle minus" aria-label="Verkleinern" data-en-label="Zoom out"><svg class="icon"><path d="M5 12h14"/></svg></button>
+          <button type="button" class="circle magnify" aria-label="Vergrößern" data-en-label="Zoom in"><svg class="icon"><use href="#i-plus"/></svg></button>
+        </div>
+      </div>
+      <div class="viewer-copy">
+        <div class="overline"><span class="stripes" aria-hidden="true"></span>VYRA ONE</div>
+        <h2 id="viewer-title"></h2>
+        <p></p>
+        <div class="chapters" role="group" aria-label="Ansicht wählen" data-en-label="Select view"></div>
+        <div class="tour-actions">
+          <button type="button" class="playback"><span class="round-play"><svg class="icon"><use href="#i-play"/></svg></span><span class="caption"></span></button>
+          <div class="tour-time" aria-hidden="true"><i></i></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

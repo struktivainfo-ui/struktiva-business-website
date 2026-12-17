@@ -17,24 +17,104 @@
       "source": "/referenzen",
       "destination": "/praxisbeispiele",
       "permanent": true
+    },
+    {
+      "source": "/demos/handwerker",
+      "destination": "/branchen/handwerk",
+      "permanent": false
+    },
+    {
+      "source": "/demos/kosmetik",
+      "destination": "/branchen/kosmetikstudios",
+      "permanent": false
+    },
+    {
+      "source": "/demos/lokaler-dienstleister",
+      "destination": "/praxisbeispiele",
+      "permanent": false
+    },
+    {
+      "source": "/digital-check/danke",
+      "destination": "/digital-check",
+      "permanent": false
     }
   ],
   "rewrites": [
     {
+      "source": "/agenturpartner",
+      "destination": "/agenturpartner/index.html"
+    },
+    {
+      "source": "/automatisierung",
+      "destination": "/automatisierung/index.html"
+    },
+    {
+      "source": "/betriebsanalyse",
+      "destination": "/betriebsanalyse/index.html"
+    },
+    {
+      "source": "/branchen",
+      "destination": "/branchen/index.html"
+    },
+    {
+      "source": "/branchen/agenturen",
+      "destination": "/branchen/agenturen/index.html"
+    },
+    {
+      "source": "/branchen/coaches",
+      "destination": "/branchen/coaches/index.html"
+    },
+    {
+      "source": "/branchen/einzelhandel",
+      "destination": "/branchen/einzelhandel/index.html"
+    },
+    {
+      "source": "/branchen/fitnessstudios",
+      "destination": "/branchen/fitnessstudios/index.html"
+    },
+    {
+      "source": "/branchen/friseure",
+      "destination": "/branchen/friseure/index.html"
+    },
+    {
+      "source": "/branchen/gastronomie",
+      "destination": "/branchen/gastronomie/index.html"
+    },
+    {
+      "source": "/branchen/handwerk",
+      "destination": "/branchen/handwerk/index.html"
+    },
+    {
+      "source": "/branchen/industrie",
+      "destination": "/branchen/industrie/index.html"
+    },
+    {
+      "source": "/branchen/kosmetikstudios",
+      "destination": "/branchen/kosmetikstudios/index.html"
+    },
+    {
       "source": "/datenschutz",
       "destination": "/datenschutz/index.html"
+    },
+    {
+      "source": "/demo/vyra-one",
+      "destination": "/demo/vyra-one/index.html"
     },
     {
       "source": "/digital-check",
       "destination": "/digital-check/index.html"
     },
     {
-      "source": "/digital-check/danke",
-      "destination": "/digital-check/danke/index.html"
+      "source": "/digitale-kundenfuehrung",
+      "destination": "/digitale-kundenfuehrung/index.html"
     },
     {
       "source": "/digitale-kundenprozesse-calw",
       "destination": "/digitale-kundenprozesse-calw/index.html"
+    },
+    {
+      "source": "/digitale-unternehmensberatung",
+      "destination": "/digitale-unternehmensberatung/index.html"
     },
     {
       "source": "/digitale-unternehmensberatung-calw",
@@ -43,6 +123,158 @@
     {
       "source": "/digitalisierung-calw",
       "destination": "/digitalisierung-calw/index.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/about",
+      "destination": "/en/about/index.html"
+    },
+    {
+      "source": "/en/agency-partners",
+      "destination": "/en/agency-partners/index.html"
+    },
+    {
+      "source": "/en/automation",
+      "destination": "/en/automation/index.html"
+    },
+    {
+      "source": "/en/business-analysis",
+      "destination": "/en/business-analysis/index.html"
+    },
+    {
+      "source": "/en/consulting",
+      "destination": "/en/consulting/index.html"
+    },
+    {
+      "source": "/en/contact",
+      "destination": "/en/contact/index.html"
+    },
+    {
+      "source": "/en/customer-journey",
+      "destination": "/en/customer-journey/index.html"
+    },
+    {
+      "source": "/en/digital-check",
+      "destination": "/en/digital-check/index.html"
+    },
+    {
+      "source": "/en/experience",
+      "destination": "/en/experience/index.html"
+    },
+    {
+      "source": "/en/industries",
+      "destination": "/en/industries/index.html"
+    },
+    {
+      "source": "/en/industries/agencies",
+      "destination": "/en/industries/agencies/index.html"
+    },
+    {
+      "source": "/en/industries/beauty-studios",
+      "destination": "/en/industries/beauty-studios/index.html"
+    },
+    {
+      "source": "/en/industries/coaches",
+      "destination": "/en/industries/coaches/index.html"
+    },
+    {
+      "source": "/en/industries/fitness-studios",
+      "destination": "/en/industries/fitness-studios/index.html"
+    },
+    {
+      "source": "/en/industries/hair-salons",
+      "destination": "/en/industries/hair-salons/index.html"
+    },
+    {
+      "source": "/en/industries/hospitality",
+      "destination": "/en/industries/hospitality/index.html"
+    },
+    {
+      "source": "/en/industries/manufacturing",
+      "destination": "/en/industries/manufacturing/index.html"
+    },
+    {
+      "source": "/en/industries/retail",
+      "destination": "/en/industries/retail/index.html"
+    },
+    {
+      "source": "/en/industries/trades",
+      "destination": "/en/industries/trades/index.html"
+    },
+    {
+      "source": "/en/legal-notice",
+      "destination": "/en/legal-notice/index.html"
+    },
+    {
+      "source": "/en/local-seo",
+      "destination": "/en/local-seo/index.html"
+    },
+    {
+      "source": "/en/pricing",
+      "destination": "/en/pricing/index.html"
+    },
+    {
+      "source": "/en/privacy",
+      "destination": "/en/privacy/index.html"
+    },
+    {
+      "source": "/en/savings-calculator",
+      "destination": "/en/savings-calculator/index.html"
+    },
+    {
+      "source": "/en/services",
+      "destination": "/en/services/index.html"
+    },
+    {
+      "source": "/en/software-systems",
+      "destination": "/en/software-systems/index.html"
+    },
+    {
+      "source": "/en/tour",
+      "destination": "/en/tour/index.html"
+    },
+    {
+      "source": "/en/web-design",
+      "destination": "/en/web-design/index.html"
+    },
+    {
+      "source": "/en/website-planner",
+      "destination": "/en/website-planner/index.html"
+    },
+    {
+      "source": "/en/work",
+      "destination": "/en/work/index.html"
+    },
+    {
+      "source": "/en/work/salon-karola",
+      "destination": "/en/work/salon-karola/index.html"
+    },
+    {
+      "source": "/en/work/salon-karola/demo",
+      "destination": "/en/work/salon-karola/demo/index.html"
+    },
+    {
+      "source": "/en/work/schoen-und-praktisch",
+      "destination": "/en/work/schoen-und-praktisch/index.html"
+    },
+    {
+      "source": "/en/work/vyra-one",
+      "destination": "/en/work/vyra-one/index.html"
+    },
+    {
+      "source": "/en/work/zerion-beyond",
+      "destination": "/en/work/zerion-beyond/index.html"
+    },
+    {
+      "source": "/erlebniswelt",
+      "destination": "/erlebniswelt/index.html"
+    },
+    {
+      "source": "/google-sichtbarkeit",
+      "destination": "/google-sichtbarkeit/index.html"
     },
     {
       "source": "/google-sichtbarkeit-calw",
@@ -73,6 +305,10 @@
       "destination": "/pakete/index.html"
     },
     {
+      "source": "/praesentation",
+      "destination": "/praesentation/index.html"
+    },
+    {
       "source": "/praxisbeispiele",
       "destination": "/praxisbeispiele/index.html"
     },
@@ -81,8 +317,20 @@
       "destination": "/praxisbeispiele/salon-karola/index.html"
     },
     {
+      "source": "/praxisbeispiele/salon-karola/demo",
+      "destination": "/praxisbeispiele/salon-karola/demo/index.html"
+    },
+    {
       "source": "/praxisbeispiele/schoen-und-praktisch",
       "destination": "/praxisbeispiele/schoen-und-praktisch/index.html"
+    },
+    {
+      "source": "/praxisbeispiele/vyra-one",
+      "destination": "/praxisbeispiele/vyra-one/index.html"
+    },
+    {
+      "source": "/praxisbeispiele/zerion-beyond",
+      "destination": "/praxisbeispiele/zerion-beyond/index.html"
     },
     {
       "source": "/schoen-und-praktisch",
@@ -99,6 +347,10 @@
     {
       "source": "/schoen-und-praktisch/kleines-wohnzimmer",
       "destination": "/schoen-und-praktisch/kleines-wohnzimmer/index.html"
+    },
+    {
+      "source": "/software-systeme",
+      "destination": "/software-systeme/index.html"
     },
     {
       "source": "/software-tools",
@@ -145,28 +397,57 @@
       "destination": "/ueber-uns/index.html"
     },
     {
+      "source": "/website-erstellen-lassen",
+      "destination": "/website-erstellen-lassen/index.html"
+    },
+    {
       "source": "/website-handwerker-calw",
       "destination": "/website-handwerker-calw/index.html"
+    },
+    {
+      "source": "/website-konfigurator",
+      "destination": "/website-konfigurator/index.html"
     },
     {
       "source": "/werbekennzeichnung",
       "destination": "/werbekennzeichnung/index.html"
     },
     {
-      "source": "/demos/handwerker",
-      "destination": "/demos/handwerker/index.html"
+      "source": "/wirtschaftlichkeitsrechner",
+      "destination": "/wirtschaftlichkeitsrechner/index.html"
+    }
+  ],
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
     },
     {
-      "source": "/demos/kosmetik",
-      "destination": "/demos/kosmetik/index.html"
-    },
-    {
-      "source": "/demos/lokaler-dienstleister",
-      "destination": "/demos/lokaler-dienstleister/index.html"
-    },
-    {
-      "source": "/((?!api/)(?!.*\\..*).*)",
-      "destination": "/index.html"
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }
